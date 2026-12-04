@@ -1,21 +1,94 @@
-# MOISAICE JM · Urban Luxury Jewelry
+[README.md](https://github.com/user-attachments/files/35843483/README.md)
 
-Aplicación independiente Next.js 16.5.0, React 19.3.1 y TypeScript estricto, preparada para importarse en Vercel. No depende de sesiones, hosting o servicios de una plataforma de IA. Interfaz editorial en marfil/obsidiana, ES/EN y COP/USD, con modo demo explícito.
+<div align="center">
 
-**Estado: demo funcional con catálogo original integrado.** El paquete `MOISAICE_JM_Catalogo_Fotos_Originales_Maxima_Calidad.zip` aporta 17 referencias bilingües, 19 fotografías originales y una editorial conceptual separada. Se verificaron los 19 hashes SHA-256 y se conservaron los JPG intactos. Los títulos, detalles y enlaces individuales provienen del catálogo entregado. Consulta [auditoría de assets](docs/ASSETS.md).
+# MOISAICE JM
 
-## Acceso sencillo para el propietario
+### URBAN LUXURY JEWELRY
 
-Entra a la tienda, baja al pie de página y pulsa **Acceso del propietario**. El demo configurable solicita nombre de acceso y contraseña, guardados en variables privadas del servidor; la sesión dura dos horas. No compartas esos valores ni los escribas en archivos versionados. En producción se solicita el correo y la contraseña de Supabase del administrador.
+**Experiencia digital de joyería urbana · Catálogo editorial · Administración comercial**
 
-También puedes abrir directamente `/admin/login` y guardarlo en favoritos. Desde el panel, **Catálogo** permite editar productos y **Configuración** permite cambiar el contacto. Los cambios demo se guardan solo en ese navegador; no se publican para clientes hasta exportarlos y actualizar la tienda. El acceso demo es solo para presentación: no habilita escrituras cloud ni sustituye la autenticación Supabase de producción.
+[![Next.js](https://img.shields.io/badge/Next.js-16.5.0-171717?logo=nextdotjs)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.3.1-171717?logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-171717?logo=typescript)](https://www.typescriptlang.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-Integración-171717?logo=supabase)](https://supabase.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-Demo-171717?logo=vercel)](https://vercel.com/)
 
-## Ejecutar localmente
+[**Explorar tienda**](https://moisaice-jm-premium.vercel.app) · [Acceso del propietario](https://moisaice-jm-premium.vercel.app/admin/login) · [Auditoría de imágenes](docs/ASSETS.md) · [Control de calidad](docs/QA.md)
+
+</div>
+
+---
+
+## Descripción del proyecto
+
+MOISAICE JM es una plataforma web independiente de joyería urbana con una dirección visual editorial en marfil y obsidiana. Combina descubrimiento de productos, personalización de la experiencia de navegación y preparación de cotizaciones con un panel privado de gestión del catálogo.
+
+Construida con Next.js, React y TypeScript estricto, está preparada para Vercel y no depende del alojamiento ni de las sesiones de una plataforma de inteligencia artificial.
+
+> **Estado del proyecto:** demo funcional publicada. La integración comercial con Supabase está implementada según la documentación original, pero requiere credenciales y pruebas de aceptación reales antes de operar en producción.
+
+| Catálogo | Fotografía | Idiomas | Monedas |
+| :---: | :---: | :---: | :---: |
+| 17 referencias | 19 originales | ES / EN | COP / USD* |
+
+*USD es una conversión orientativa; COP es la moneda de referencia.*
+
+## Contenido
+
+- [Funcionalidades](#funcionalidades)
+- [Stack tecnológico](#stack-tecnológico)
+- [Instalación y desarrollo local](#instalación-y-desarrollo-local)
+- [Administración de la tienda](#administración-de-la-tienda)
+- [Rutas y funciones](#rutas-y-funciones)
+- [Arquitectura del repositorio](#arquitectura-del-repositorio)
+- [Gestión del catálogo](#gestión-del-catálogo)
+- [Configuración de producción con Supabase](#configuración-de-producción-con-supabase)
+- [SEO y despliegue](#seo-y-despliegue)
+- [Limitaciones y criterios de aceptación](#limitaciones-y-criterios-de-aceptación)
+
+## Funcionalidades
+
+| Módulo | Alcance |
+|---|---|
+| Escaparate editorial | Colecciones, looks, fichas de producto y fotografía original. |
+| Catálogo | Búsqueda bilingüe, filtros, variantes, precios y disponibilidad. |
+| Experiencia del visitante | Temas White/Dark, favoritos y bolsa persistentes en el navegador. |
+| Cotizaciones | Preparación de enlaces WhatsApp, sin envío automático ni cobro. |
+| Atelier y guía | Personalización de anillos, referencias de medidas y preguntas frecuentes. |
+| Admin Studio | Edición, importación, exportación, archivo y configuración del catálogo. |
+| Persistencia comercial | Integración Supabase pendiente de validación real. |
+
+### Integridad del catálogo
+
+El paquete `MOISAICE_JM_Catalogo_Fotos_Originales_Maxima_Calidad.zip` aporta las 17 referencias bilingües y 19 fotografías originales. La documentación original registra la verificación de los 19 hashes SHA-256 y la conservación de los JPG intactos. La editorial conceptual se mantiene separada e identificada. Véase [auditoría de assets](docs/ASSETS.md).
+
+## Stack tecnológico
+
+| Capa | Tecnología |
+|---|---|
+| Aplicación | Next.js 16.5.0 · React 19.3.1 |
+| Lenguaje y validación | TypeScript estricto · Zod |
+| Datos demo | JSON · LocalStorage |
+| Datos comerciales | Supabase · PostgreSQL · RLS · Storage · Auth |
+| Calidad | Scripts de lint, typecheck, tests y Playwright |
+| Infraestructura | Node.js 22/24 · npm · Vercel |
+
+### Modos de operación
+
+| Característica | Demo | Producción comercial |
+|---|---|---|
+| Catálogo | Archivos JSON | Supabase |
+| Administración | Credenciales privadas demo | Supabase Auth y rol admin |
+| Cambios | Locales al navegador hasta exportar y desplegar | Persistencia compartida por validar |
+| Indexación | Deshabilitada | Solo con aprobación explícita |
+
+## Instalación y desarrollo local
 
 Requisitos: Node.js 22 o 24, npm. Verificado con Node 24.19.0 y npm 11.17.0 en Windows.
 
 ```powershell
-cd "C:\Users\khale\OneDrive\Escritorio\WEB MOISACE\moisaice-jm-premium"
+cd moisaice-jm-premium
 npm ci
 Copy-Item .env.example .env.local
 # Completa DEMO_ADMIN_USERNAME, DEMO_ADMIN_PASSWORD
@@ -23,7 +96,22 @@ Copy-Item .env.example .env.local
 npm run dev -- --port 3100
 ```
 
+### Variables de entorno para demo
+
+```dotenv
+STORE_MODE=demo
+SITE_URL=http://localhost:3100
+INDEXING_APPROVED=false
+DEMO_ADMIN_USERNAME=
+DEMO_ADMIN_PASSWORD=
+DEMO_ADMIN_SESSION_SECRET=
+```
+
+Completa los tres valores privados antes de iniciar sesión. No publiques `.env.local`.
+
 Abre http://localhost:3100. Panel: http://localhost:3100/admin. En modo demo, el panel pide nombre de acceso y contraseña; la sesión expira en dos horas. Para una publicación de demostración en Vercel, configura esas variables como secretos del proyecto, mantén `STORE_MODE=demo` y `INDEXING_APPROVED=false`. El panel demo no se conecta a datos de clientes y sus cambios son locales al navegador. Para uso comercial, configura Supabase Auth y rol `admin`; no reutilices las claves demo.
+
+### Verificación y pruebas
 
 ```powershell
 npm run lint
@@ -35,6 +123,12 @@ npm run start -- --port 3100
 ```
 
 Las pruebas UI usan Chrome instalado y levantan su propio servidor de build en localhost:3107. Primero ejecuta build. En un entorno sin Chrome instala Chromium con `npx playwright install chromium` y cambia `channel: 'chrome'` en playwright.config.ts por el canal correspondiente o elimínalo. No uses un servidor de otra aplicación para las pruebas.
+
+## Administración de la tienda
+
+Entra a la tienda, baja al pie de página y pulsa **Acceso del propietario**. El demo configurable solicita nombre de acceso y contraseña, guardados en variables privadas del servidor; la sesión dura dos horas. No compartas esos valores ni los escribas en archivos versionados. En producción se solicita el correo y la contraseña de Supabase del administrador.
+
+También puedes abrir directamente `/admin/login` y guardarlo en favoritos. Desde el panel, **Catálogo** permite editar productos y **Configuración** permite cambiar el contacto. Los cambios demo se guardan solo en ese navegador; no se publican para clientes hasta exportarlos y actualizar la tienda. El acceso demo es solo para presentación: no habilita escrituras cloud ni sustituye la autenticación Supabase de producción.
 
 ## Rutas y funciones
 
@@ -58,7 +152,19 @@ La preferencia White/Dark, idioma, moneda, favoritos y bolsa se guarda en `moisa
 
 COP es el valor de verdad. USD se calcula COP / 4000 por defecto, etiquetado como ilustrativo. Una tasa manual sigue siendo orientativa: no se conecta a un proveedor del día. Precios base, precio de variante, stock nullable y estado están separados. Las cantidades de bolsa se limitan al stock confirmado y a 99; una pieza archivada, agotada o variante inválida se retira al reconciliar. Las variantes MJ-003 y MJ-004 muestran `Desde` con su mínimo verificado.
 
-## Archivos principales
+## Arquitectura del repositorio
+
+```text
+moisaice-jm-premium/
+├── app/api/admin/          # API administrativa
+├── components/             # Escaparate y panel
+├── data/                   # Catálogo y configuración demo
+├── lib/                    # Dominio, validación y acceso a datos
+├── scripts/                # Importación y seed
+├── supabase/migrations/    # Esquema SQL y RLS
+├── tests/                  # Pruebas
+└── docs/                   # Auditoría y QA
+```
 
 - `data/catalogo.json`, `data/config.json`: fuente demo, validada con Zod.
 - `lib/schema.ts`, `lib/commerce.ts`: contrato, precios, bolsa, CSV y WhatsApp.
@@ -70,7 +176,7 @@ COP es el valor de verdad. USD se calcula COP / 4000 por defecto, etiquetado com
 - `scripts/seed.mjs`: semilla idempotente; no sobrescribe ediciones existentes.
 - `tests/`: pruebas de lógica y navegador.
 
-## Uso del panel demo e importación
+## Gestión del catálogo
 
 1. En `/admin/products`, editar campos comunes o la ficha JSON completa. Incluye ambos idiomas, categoría, descripción, medidas documentadas, fuente, variantes, imágenes y estado.
 2. `images` contiene `{url, alt:{es,en}}`. URLs HTTPS o rutas `/catalog/foto.webp`, sin SVG subido. La lista controla el orden; hay preview, subir orden y quitar referencia con confirmación. El borrado no elimina originales.
@@ -81,7 +187,7 @@ COP es el valor de verdad. USD se calcula COP / 4000 por defecto, etiquetado com
 
 Los cambios de estado coherentes (p. ej. disponible con stock positivo) pueden hacerse juntos en la ficha JSON. La interfaz usa campos básicos y un editor estructurado completo; no pretende ser un sistema de gestión comercial externo.
 
-## Supabase y producción
+## Configuración de producción con Supabase
 
 No se han recibido credenciales ni ejecutado pruebas contra Supabase. La implementación es conectable, pero **RLS, subida y persistencia multiusuario requieren pruebas de aceptación en un proyecto real antes de usar datos comerciales**.
 
@@ -104,7 +210,7 @@ on conflict(user_id) do nothing;
 
 `quote_requests` prepara el esquema privado pero no se usa para simular recepción de WhatsApp. No hay pasarela, captura de datos de clientes, pedidos ficticios, AR ni probador. Cualquier integración de pagos necesitará proveedor, credenciales, idempotencia, webhooks verificados y pruebas separadas.
 
-## SEO y publicación
+## SEO y despliegue
 
 Demo siempre noindex, robots bloquea rastreo y sitemap no contiene URLs. Admin siempre noindex. Al activar `STORE_MODE=production`, `INDEXING_APPROVED=true` y `SITE_URL` HTTPS, las páginas públicas permiten indexación y sitemap publica rutas; bolsa/favoritos/admin quedan excluidos. Los metadatos son bilingües y los productos tienen título y descripción propios. No se generan Offers, ratings, disponibilidad estructurada ni hreflang ficticio; ambos idiomas usan la misma URL con preferencia local. Para SEO independiente por idioma hace falta extender a rutas locales antes de añadir hreflang.
 
@@ -112,8 +218,8 @@ El remoto Git está configurado, pero el proyecto Vercel publicado no está cone
 
 ```powershell
 git status
-git add .
-git commit -m "Build MOISAICE JM storefront and admin demo"
+git add README.md
+git commit -m "docs: improve project README"
 git push -u origin HEAD
 ```
 
@@ -121,7 +227,7 @@ Demo publicada en producción: https://moisaice-jm-premium.vercel.app. El proyec
 
 Referencias oficiales consultadas: [Next.js](https://nextjs.org/docs/app/getting-started/installation), [Next.js en Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs), [RLS de Supabase](https://supabase.com/docs/guides/database/postgres/row-level-security). Versiones existentes verificadas también con npm; package-lock.json fija la resolución instalada.
 
-## Límites de aceptación
+## Limitaciones y criterios de aceptación
 
 - El catálogo de máxima calidad ya está integrado. Sigue pendiente el ZIP de código de la versión estática anterior, por lo que no se puede certificar su migración. [Inventario](docs/ASSETS.md).
 - Sin credenciales: no se ha probado Supabase, políticas RLS, transacciones SQL, roles, uploads reales ni concurrencia. No se declara seguridad de producción certificada.
@@ -129,3 +235,12 @@ Referencias oficiales consultadas: [Next.js](https://nextjs.org/docs/app/getting
 - El panel está en español; el escaparate tiene ES/EN. No hay feed real de Instagram, tasas automáticas, cobros o estados de WhatsApp.
 - No se han medido puntuaciones Lighthouse; no se afirman los objetivos 90+/95+.
 - Estado de pruebas y capturas: [QA](docs/QA.md).
+---
+
+<div align="center">
+
+**MOISAICE JM** · Urban Luxury Jewelry
+
+[Volver al inicio](#moisaice-jm)
+
+</div>
