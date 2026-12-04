@@ -1,0 +1,681 @@
+[
+  {
+    "sku": "MJ-001",
+    "slug": "mj-001",
+    "category": "cadenas",
+    "title": {
+      "es": "Cadena Estelar",
+      "en": "Stellar Chain"
+    },
+    "description": {
+      "es": "Moissanita; garantía y contraentrega indicadas. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Moissanite; warranty and cash on delivery listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Cadena Estrellada de Moissanita",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/509d19c2-a700-4f86-a18b-4527bcc1ad5a",
+    "price": 1500000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Cadenas/MJ-001_Cadena_Estelar.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Cadena Estelar · fotografía original 1",
+          "en": "Stellar Chain · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-002",
+    "slug": "mj-002",
+    "category": "cadenas",
+    "title": {
+      "es": "Cadena Tennis · 3 mm",
+      "en": "Tennis Chain · 3 mm"
+    },
+    "description": {
+      "es": "Plata 925, moissanita; certificado y garantía indicados. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "925 silver, moissanite; certificate and warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Cadena tennis 3 mm",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/69cb41db-fc45-4095-8cd3-3d21398a9ac5",
+    "price": 850000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": {
+      "es": "Plata 925",
+      "en": "925 silver"
+    },
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": {
+      "es": "3 mm",
+      "en": "3 mm"
+    },
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Cadenas/MJ-002_Cadena_Tennis_3_mm.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Cadena Tennis · 3 mm · fotografía original 1",
+          "en": "Tennis Chain · 3 mm · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-003",
+    "slug": "mj-003",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera Tennis · Edición a medida",
+      "en": "Tennis Bracelet · Custom Width"
+    },
+    "description": {
+      "es": "Moissanita; certificado y garantía indicados. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Moissanite; certificate and warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Pulso tennis de todos los MM",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/e7c6ac77-0411-4a84-9f56-319c396dcabb",
+    "price": 700000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [
+      {
+        "id": "3mm",
+        "label": "3 mm",
+        "price": 550000,
+        "stock": null
+      },
+      {
+        "id": "4mm",
+        "label": "4 mm",
+        "price": 700000,
+        "stock": null
+      },
+      {
+        "id": "5mm",
+        "label": "5 mm",
+        "price": 900000,
+        "stock": null
+      }
+    ],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-003_Pulsera_Tennis_Edicion_a_medida.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Pulsera Tennis · Edición a medida · fotografía original 1",
+          "en": "Tennis Bracelet · Custom Width · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-004",
+    "slug": "mj-004",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera de eslabones",
+      "en": "Link Bracelet"
+    },
+    "description": {
+      "es": "Moissanita; certificado y garantía indicados. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Moissanite; certificate and warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "PULSERA GUCCI MOISSANITA",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/3b236edd-0f18-47e7-ad81-3fd7c37dea2d",
+    "price": 900000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [
+      {
+        "id": "6mm",
+        "label": "6 mm",
+        "price": 750000,
+        "stock": null
+      },
+      {
+        "id": "8mm",
+        "label": "8 mm",
+        "price": 900000,
+        "stock": null
+      }
+    ],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-004_Pulsera_de_eslabones.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Pulsera de eslabones · fotografía original 1",
+          "en": "Link Bracelet · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-005",
+    "slug": "mj-005",
+    "category": "cadenas",
+    "title": {
+      "es": "Cadena Tennis · 4 mm",
+      "en": "Tennis Chain · 4 mm"
+    },
+    "description": {
+      "es": "Moissanita; certificado, garantía y contraentrega indicados. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Moissanite; certificate, warranty and cash on delivery listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Cadena tennis 4 mm",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/7952f825-15f1-4846-823d-4130d08fa184",
+    "price": 1100000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": {
+      "es": "4 mm",
+      "en": "4 mm"
+    },
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Cadenas/MJ-005_Cadena_Tennis_4_mm.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Cadena Tennis · 4 mm · fotografía original 1",
+          "en": "Tennis Chain · 4 mm · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-006",
+    "slug": "mj-006",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera Tennis · 3 mm",
+      "en": "Tennis Bracelet · 3 mm"
+    },
+    "description": {
+      "es": "Moissanita; certificado, garantía y contraentrega indicados. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Moissanite; certificate, warranty and cash on delivery listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Pulsera tennis 3mm",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/80ed7bcc-316d-404d-9465-253774376098",
+    "price": 550000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": {
+      "es": "3 mm",
+      "en": "3 mm"
+    },
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-006_Pulsera_Tennis_3_mm.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Pulsera Tennis · 3 mm · fotografía original 1",
+          "en": "Tennis Bracelet · 3 mm · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-007",
+    "slug": "mj-007",
+    "category": "relojes",
+    "title": {
+      "es": "Reloj Moissanita · I",
+      "en": "Moissanite Watch · I"
+    },
+    "description": {
+      "es": "Cristal de zafiro; resistencia al agua según especificaciones, sin grado publicado. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Sapphire crystal; water resistance according to specifications, no rating published. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Reloj con moissanitas",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/6d0d4346-a7ca-4b8a-8f07-54b55883850d",
+    "price": 2000000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Relojes/MJ-007_Reloj_Moissanita_I.jpg",
+        "width": 1130,
+        "height": 1080,
+        "alt": {
+          "es": "Reloj Moissanita · I · fotografía original 1",
+          "en": "Moissanite Watch · I · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-008",
+    "slug": "mj-008",
+    "category": "relojes",
+    "title": {
+      "es": "Reloj Moissanita · II",
+      "en": "Moissanite Watch · II"
+    },
+    "description": {
+      "es": "Cristal de zafiro; resistencia al agua según especificaciones, sin grado publicado. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Sapphire crystal; water resistance according to specifications, no rating published. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "RELOJ MOISSANITA",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/e4656737-d726-419a-ba77-fb149fed80b6",
+    "price": 2000000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Relojes/MJ-008_Reloj_Moissanita_II.jpg",
+        "width": 1127,
+        "height": 1080,
+        "alt": {
+          "es": "Reloj Moissanita · II · fotografía original 1",
+          "en": "Moissanite Watch · II · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-009",
+    "slug": "mj-009",
+    "category": "anillos",
+    "title": {
+      "es": "Anillo Baguette · I",
+      "en": "Baguette Ring · I"
+    },
+    "description": {
+      "es": "Bajo pedido; piedras tipo baguette; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Made to order; baguette-style stones; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Anillo Bajo fabricación",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/d0bd8f7e-ed35-4dd5-bbd7-4c394645f15c",
+    "price": 1200000,
+    "stock": null,
+    "status": "made_to_order",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Anillos/MJ-009_Anillo_Baguette_I.jpg",
+        "width": 1080,
+        "height": 1080,
+        "alt": {
+          "es": "Anillo Baguette · I · fotografía original 1",
+          "en": "Baguette Ring · I · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-010",
+    "slug": "mj-010",
+    "category": "anillos",
+    "title": {
+      "es": "Anillo Cruz",
+      "en": "Cross Ring"
+    },
+    "description": {
+      "es": "Bajo pedido; baguette y moissanita; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Made to order; baguette and moissanite; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Anillo cruz bajo fabricación",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/e5ef40fd-4378-44f7-bc10-7b575690aa30",
+    "price": 1200000,
+    "stock": null,
+    "status": "made_to_order",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Anillos/MJ-010_Anillo_Cruz.jpg",
+        "width": 998,
+        "height": 1080,
+        "alt": {
+          "es": "Anillo Cruz · fotografía original 1",
+          "en": "Cross Ring · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-011",
+    "slug": "mj-011",
+    "category": "anillos",
+    "title": {
+      "es": "Anillo Estrella",
+      "en": "Star Ring"
+    },
+    "description": {
+      "es": "Bajo pedido; moissanita; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Made to order; moissanite; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Anillo estrella bajo fabricación",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/3a9add16-8316-479a-ab6f-5cf60c4d6630",
+    "price": 1200000,
+    "stock": null,
+    "status": "made_to_order",
+    "published": true,
+    "material": null,
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Anillos/MJ-011_Anillo_Estrella.jpg",
+        "width": 1042,
+        "height": 1080,
+        "alt": {
+          "es": "Anillo Estrella · fotografía original 1",
+          "en": "Star Ring · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-012",
+    "slug": "mj-012",
+    "category": "anillos",
+    "title": {
+      "es": "Anillo Baguette · II",
+      "en": "Baguette Ring · II"
+    },
+    "description": {
+      "es": "Bajo pedido; piedras tipo baguette; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Made to order; baguette-style stones; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Anillo bajo fabricación",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/3c9ae575-69db-42f6-9ee6-2c06cb8d9515",
+    "price": 1200000,
+    "stock": null,
+    "status": "made_to_order",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Anillos/MJ-012_Anillo_Baguette_II.jpg",
+        "width": 1042,
+        "height": 1080,
+        "alt": {
+          "es": "Anillo Baguette · II · fotografía original 1",
+          "en": "Baguette Ring · II · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-013",
+    "slug": "mj-013",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera Floral Roja",
+      "en": "Red Floral Bracelet"
+    },
+    "description": {
+      "es": "Plata S925; piedras rojas de material no especificado; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "S925 silver; red stones, material unspecified; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Pulsera floral",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/636222e2-47e9-483f-a998-55ba547bec6c",
+    "price": 1500000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": {
+      "es": "Plata 925",
+      "en": "925 silver"
+    },
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-013_Pulsera_Floral_Roja.jpg",
+        "width": 1350,
+        "height": 1080,
+        "alt": {
+          "es": "Pulsera Floral Roja · fotografía original 1",
+          "en": "Red Floral Bracelet · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-014",
+    "slug": "mj-014",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera Cruz Gótica",
+      "en": "Gothic Cross Bracelet"
+    },
+    "description": {
+      "es": "Plata S925; moissanita; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "S925 silver; moissanite; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Pulsera tipo Chrome hearts",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/e96bcf64-f110-461d-a2d7-15df6f5642bd",
+    "price": 1900000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": {
+      "es": "Plata 925",
+      "en": "925 silver"
+    },
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-014_Pulsera_Cruz_Gotica.jpg",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "es": "Pulsera Cruz Gótica · fotografía original 1",
+          "en": "Gothic Cross Bracelet · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-015",
+    "slug": "mj-015",
+    "category": "pulseras",
+    "title": {
+      "es": "Pulsera Trébol y Cruz",
+      "en": "Clover & Cross Bracelet"
+    },
+    "description": {
+      "es": "Plata S925; moissanita; garantía indicada. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "S925 silver; moissanite; warranty listed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Van cleef con cruces",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/b0773bec-bab2-4c9d-bf7b-3c08dcbed2d4",
+    "price": 1350000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": {
+      "es": "Plata 925",
+      "en": "925 silver"
+    },
+    "stone": {
+      "es": "Moissanita",
+      "en": "Moissanite"
+    },
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Pulseras/MJ-015_Pulsera_Trebol_y_Cruz.jpg",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "es": "Pulsera Trébol y Cruz · fotografía original 1",
+          "en": "Clover & Cross Bracelet · original photograph 1"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-016",
+    "slug": "mj-016",
+    "category": "cadenas",
+    "title": {
+      "es": "Cadena Trébol",
+      "en": "Clover Chain"
+    },
+    "description": {
+      "es": "Material y especificaciones por confirmar. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Materials and specifications to be confirmed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Cadena trébol",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/bf951aeb-0a96-4cc4-9bc1-7c276735508a",
+    "price": 1900000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Cadenas/MJ-016_Cadena_Trebol_Foto_01.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Cadena Trébol · fotografía original 1",
+          "en": "Clover Chain · original photograph 1"
+        }
+      },
+      {
+        "url": "/originals/Fotos/Cadenas/MJ-016_Cadena_Trebol_Foto_02.jpg",
+        "width": 810,
+        "height": 1080,
+        "alt": {
+          "es": "Cadena Trébol · fotografía original 2",
+          "en": "Clover Chain · original photograph 2"
+        }
+      }
+    ]
+  },
+  {
+    "sku": "MJ-017",
+    "slug": "mj-017",
+    "category": "sets",
+    "title": {
+      "es": "Set de joyería",
+      "en": "Jewelry Set"
+    },
+    "description": {
+      "es": "Contenido, material y marca por confirmar. Información publicada en el catálogo de origen; confirma condiciones y precio final con tu asesor.",
+      "en": "Contents, material and brand to be confirmed. Information listed in the source catalog; confirm terms and final pricing with your advisor."
+    },
+    "originalName": "Set completo swaroski",
+    "source": "https://joyeria-con-moissanita-s925-o-18k.shelfkat.store/v/joyeria-con-moissanita-s925-o-18k/05eeaf4f-8bbf-4820-9c37-34adb8d1a4cc",
+    "price": 450000,
+    "stock": null,
+    "status": "unconfirmed",
+    "published": true,
+    "material": null,
+    "stone": null,
+    "measurements": null,
+    "variants": [],
+    "images": [
+      {
+        "url": "/originals/Fotos/Sets/MJ-017_Set_de_joyeria_Foto_01.jpg",
+        "width": 608,
+        "height": 1080,
+        "alt": {
+          "es": "Set de joyería · fotografía original 1",
+          "en": "Jewelry Set · original photograph 1"
+        }
+      },
+      {
+        "url": "/originals/Fotos/Sets/MJ-017_Set_de_joyeria_Foto_02.jpg",
+        "width": 608,
+        "height": 1080,
+        "alt": {
+          "es": "Set de joyería · fotografía original 2",
+          "en": "Jewelry Set · original photograph 2"
+        }
+      }
+    ]
+  }
+]

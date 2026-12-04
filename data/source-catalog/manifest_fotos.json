@@ -1,0 +1,211 @@
+[
+  {
+    "sku": "MJ-001",
+    "nombre": "Cadena Estelar",
+    "nombre_original": "Cadena Estrellada de Moissanita",
+    "foto": "Fotos/Cadenas/MJ-001_Cadena_Estelar.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "127baa90c41218f23b57acc1273c70785e835199a9e813913fbc1f39354c33df",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-002",
+    "nombre": "Cadena Tennis · 3 mm",
+    "nombre_original": "Cadena tennis 3 mm",
+    "foto": "Fotos/Cadenas/MJ-002_Cadena_Tennis_3_mm.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "b34f46fa8ba58e332ecd187e575130aca675b8bd704275782518270321837ebe",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-003",
+    "nombre": "Pulsera Tennis · Edición a medida",
+    "nombre_original": "Pulso tennis de todos los MM",
+    "foto": "Fotos/Pulseras/MJ-003_Pulsera_Tennis_Edicion_a_medida.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "2aa955544464da0b54d539276d9a24157338599f2187d56b599ef2f97637353f",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-004",
+    "nombre": "Pulsera de eslabones",
+    "nombre_original": "PULSERA GUCCI MOISSANITA",
+    "foto": "Fotos/Pulseras/MJ-004_Pulsera_de_eslabones.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "97f8bdddfd0e0be5a997d68da0fddece5e1761c70bc523c1eb8c0b4ef7aa8178",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-005",
+    "nombre": "Cadena Tennis · 4 mm",
+    "nombre_original": "Cadena tennis 4 mm",
+    "foto": "Fotos/Cadenas/MJ-005_Cadena_Tennis_4_mm.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "e2cd809cd20001222e3884c68b3872871b10aed9925583ea43f255b29b2bb1b4",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-006",
+    "nombre": "Pulsera Tennis · 3 mm",
+    "nombre_original": "Pulsera tennis 3mm",
+    "foto": "Fotos/Pulseras/MJ-006_Pulsera_Tennis_3_mm.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "30b80b72ab824f40bc23a66d5ce90862ac9a8ac404b6ea287ef195c6d71446f2",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-007",
+    "nombre": "Reloj Moissanita · I",
+    "nombre_original": "Reloj con moissanitas",
+    "foto": "Fotos/Relojes/MJ-007_Reloj_Moissanita_I.jpg",
+    "ancho_px": 1130,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "a2af1193d6d3da7833b3d1ca4870627fe6f91108a5a39ccff1445a20ad243d95",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-008",
+    "nombre": "Reloj Moissanita · II",
+    "nombre_original": "RELOJ MOISSANITA",
+    "foto": "Fotos/Relojes/MJ-008_Reloj_Moissanita_II.jpg",
+    "ancho_px": 1127,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "adaf3939d704543b443d07d6231954947fdf76530dbdedb106abea040d25e740",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-009",
+    "nombre": "Anillo Baguette · I",
+    "nombre_original": "Anillo Bajo fabricación",
+    "foto": "Fotos/Anillos/MJ-009_Anillo_Baguette_I.jpg",
+    "ancho_px": 1080,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "b06b384939b323ed8a402016ba1a652af53ab863d02974903ddfa6bd54bab731",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-010",
+    "nombre": "Anillo Cruz",
+    "nombre_original": "Anillo cruz bajo fabricación",
+    "foto": "Fotos/Anillos/MJ-010_Anillo_Cruz.jpg",
+    "ancho_px": 998,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "0e86e8bb56984f1a0a80c1aec030685fc67a0e5658948cb4a4dfc21c47d6c68c",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-011",
+    "nombre": "Anillo Estrella",
+    "nombre_original": "Anillo estrella bajo fabricación",
+    "foto": "Fotos/Anillos/MJ-011_Anillo_Estrella.jpg",
+    "ancho_px": 1042,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "a4563ed1d89c04dbbf1bf7fa0f6cfd7a197920a2ee4cad58290d46e5bd9ca559",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-012",
+    "nombre": "Anillo Baguette · II",
+    "nombre_original": "Anillo bajo fabricación",
+    "foto": "Fotos/Anillos/MJ-012_Anillo_Baguette_II.jpg",
+    "ancho_px": 1042,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "b1d7fa09d3e7e31ff6cece110bd647d05df90a44756269421655c78ce122c786",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-013",
+    "nombre": "Pulsera Floral Roja",
+    "nombre_original": "Pulsera floral",
+    "foto": "Fotos/Pulseras/MJ-013_Pulsera_Floral_Roja.jpg",
+    "ancho_px": 1350,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "805bb64ed83320c53ce6d8c91e2995509294f371c2a3b5a0facc720c2b536b15",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-014",
+    "nombre": "Pulsera Cruz Gótica",
+    "nombre_original": "Pulsera tipo Chrome hearts",
+    "foto": "Fotos/Pulseras/MJ-014_Pulsera_Cruz_Gotica.jpg",
+    "ancho_px": 1536,
+    "alto_px": 1024,
+    "orden": 1,
+    "sha256": "ea9159b561345caa3e02947134f407f851125493fb7a86d2b4dd4327a1e481f3",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-015",
+    "nombre": "Pulsera Trébol y Cruz",
+    "nombre_original": "Van cleef con cruces",
+    "foto": "Fotos/Pulseras/MJ-015_Pulsera_Trebol_y_Cruz.jpg",
+    "ancho_px": 1536,
+    "alto_px": 1024,
+    "orden": 1,
+    "sha256": "c5fd6d4cfa13fa0942426fd306427fa396f0cc678a38ae987639066f2eaf0a39",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-016",
+    "nombre": "Cadena Trébol",
+    "nombre_original": "Cadena trébol",
+    "foto": "Fotos/Cadenas/MJ-016_Cadena_Trebol_Foto_01.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "e7438b2386b325d60637aa938191cdd6d379efe3a04de3dfd3f3aea6bc6038c7",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-016",
+    "nombre": "Cadena Trébol",
+    "nombre_original": "Cadena trébol",
+    "foto": "Fotos/Cadenas/MJ-016_Cadena_Trebol_Foto_02.jpg",
+    "ancho_px": 810,
+    "alto_px": 1080,
+    "orden": 2,
+    "sha256": "3590f853ee81a9e3201910cd26b201419ae299ccbb55c42c5464c6551f8b5b31",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-017",
+    "nombre": "Set de joyería",
+    "nombre_original": "Set completo swaroski",
+    "foto": "Fotos/Sets/MJ-017_Set_de_joyeria_Foto_01.jpg",
+    "ancho_px": 608,
+    "alto_px": 1080,
+    "orden": 1,
+    "sha256": "950a21b702108546fe3d420afdb020b62e79f81642c66650e23d056a5acc0101",
+    "tipo": "Fotografía original"
+  },
+  {
+    "sku": "MJ-017",
+    "nombre": "Set de joyería",
+    "nombre_original": "Set completo swaroski",
+    "foto": "Fotos/Sets/MJ-017_Set_de_joyeria_Foto_02.jpg",
+    "ancho_px": 608,
+    "alto_px": 1080,
+    "orden": 2,
+    "sha256": "aa70c34cdff42cf3ebb72aabfa0c2ee436a4139a32f0ba8af1c0c0df4b7f974e",
+    "tipo": "Fotografía original"
+  }
+]

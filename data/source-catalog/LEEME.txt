@@ -1,0 +1,3 @@
+MOISAICE JM | Catálogo de fotografías originales, máxima calidad disponible.
+17 referencias, 19 fotografías originales, 1 visual editorial conceptual aparte.
+Los archivos JPG son exactamente los descargados del catálogo público: sin reescalado, recompresión, filtros ni pérdida de información. Los nombres corresponden a las referencias propuestas en el catálogo. El JSON y CSV contienen precios COP, nombres en español/inglés, especificaciones, variantes y rutas de cada imagen. El stock no está publicado; confirmar con el vendedor. La imagen conceptual no es fotografía real del producto.

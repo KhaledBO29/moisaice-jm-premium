@@ -1,0 +1,13 @@
+{
+  "whatsapp": "573226027394",
+  "instagram": "https://www.instagram.com/moissaice.jm/",
+  "usdRate": 4000,
+  "rateKind": "illustrative",
+  "rateDate": "",
+  "rateSource": "Demo",
+  "policies": {
+    "es": "Disponibilidad, materiales, certificación, garantía, entrega y precio final sujetos a confirmación con el asesor. La bolsa no confirma una compra ni reserva inventario.",
+    "en": "Availability, materials, certification, warranty, delivery and final price must be confirmed with your advisor. The bag does not confirm a purchase or reserve stock."
+  },
+  "defaultTheme": "light"
+}
